@@ -1,9 +1,9 @@
 ---
 id: 10
-title: "Websites I Run for Clients"
+title: "Websites I Run for Small Businesses"
 size: "L"
 tech: ["Docker", "GitHub Actions", "GHCR", "Coolify", "Traefik", "Beszel", "Umami", "Playwright", "Next.js", "Sanity", "TypeScript"]
-summary: "The websites I build and then keep running for clients through Chief Studios. Every site gets the same setup underneath: an image built in CI, staging and production, deploys through Tower, health checks and monitoring."
+summary: "The websites I build and then keep running for small businesses through Chief Studios. Every site gets the same setup underneath: an image built in CI, staging and production, deploys through Tower, health checks and monitoring."
 link: "https://chiefstudios.de"
 image: "../../assets/projects/ZurLaterneHome.png"
 showMoreButton: true
@@ -11,7 +11,7 @@ showClients: true
 featured: 2
 ---
 
-# Websites I Run for Clients
+# Websites I Run for Small Businesses
 
 Through Chief Studios I build websites for small businesses, and then I keep running them. The sites look nothing alike, but the setup underneath is the same for every one.
 
