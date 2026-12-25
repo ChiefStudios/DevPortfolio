@@ -9,14 +9,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/node": "^10.1.4",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/node": "^11.2.2",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/typography": "^0.5.19",
-    "@tailwindcss/vite": "^4.1.16",
-    "astro": "^6.0.4",
-    "tailwindcss": "^4.1.16"
-  },
-  "overrides": {
-    "vite": "^7"
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.3.8",
+    "tailwindcss": "^4.3.5"
   }
 }
