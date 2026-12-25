@@ -1,5 +1,7 @@
 # Pinned base image so builds are reproducible
-FROM node:22.15.0-alpine AS builder
+FROM node:24.24.0-alpine3.25 AS base
+
+FROM base AS builder
 WORKDIR /app
 
 # Install all dependencies required for building Astro.
@@ -10,7 +12,7 @@ RUN npm ci
 COPY astro/ ./
 RUN npm run build && npm prune --omit=dev
 
-FROM node:22.15.0-alpine AS runner
+FROM base AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 ENV HOST=0.0.0.0
